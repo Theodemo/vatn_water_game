@@ -1,0 +1,10 @@
+{
+  "availWater": 0.0,
+  "requiredWater": 15.5,
+  "population": 39,
+  "satisfactionPop": 40,
+  "foodQuantity": 70,
+  "electricity": 76,
+  "housing": 70,
+  "daysSurvived": 7
+}
